@@ -39,10 +39,9 @@ based on their A/L stream, Z-score, and district.
 
 ## How to Run the GUI
 
-Open a terminal (Command Prompt or PowerShell) and run:
+Open a terminal (Command Prompt or PowerShell), navigate to this project folder, and run:
 
-```
-cd "c:\Users\USER\Desktop\sem 4\deductive reasoning & logical programming\assignment"
+```bash
 python uni_advisor_gui.py
 ```
 
